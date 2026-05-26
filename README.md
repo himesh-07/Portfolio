@@ -1,4 +1,4 @@
-# 🚀 Sortfolio — Personal Portfolio Website
+# 🚀 Portfolio — Personal Portfolio Website
 
 A full-stack personal portfolio website built with **React + Vite** (frontend) and **Node.js + Express + MongoDB** (backend), deployed on **Vercel** and **Render**.
 
