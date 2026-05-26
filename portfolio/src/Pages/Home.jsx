@@ -1,11 +1,11 @@
 import { useState, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
-import ContactModal from "../components/ContactModal";
+import ContactModal from "../Components/ContactModal";
 import hh from "../assets/HH.jpeg";
 import SplashCursor from "../Components/SplashCursor";
 import TextType from "../Components/TextType";
-import MarqueeSection from "../components/MarqueeSection";
-import AnimatedButton from "../components/AnimatedButton";
+import MarqueeSection from "../Components/MarqueeSection";
+import AnimatedButton from "../Components/AnimatedButton";
 import { FaGithub,  FaXTwitter, FaLinkedinIn, FaInstagram } from "react-icons/fa6";
 import free from "../assets/free.png";
 

@@ -1,9 +1,9 @@
 import React, { useState } from "react";
-import ContactModal from "../components/ContactModal";
+import ContactModal from "../Components/ContactModal";
 import { motion } from "framer-motion";
 import { IoMdDownload } from "react-icons/io";
 import nw from "../assets/nw.png";
-import AnimatedButton from "../components/AnimatedButton";
+import AnimatedButton from "../Components/AnimatedButton";
 
 import Techstack from "../Components/Techstack";
 const About = () => {

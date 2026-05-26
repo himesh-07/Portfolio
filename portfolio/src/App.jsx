@@ -7,17 +7,17 @@ import {
 } from "react-router-dom";
 
 // Components
-import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
-import Preloader from "./components/Preloader";
-import { ParticleTrail } from "./components/ParticleTrail";
+import Navbar from "./Components/Navbar";
+import Footer from "./Components/Footer";
+import Preloader from "./Components/Preloader";
+import { ParticleTrail } from "./Components/ParticleTrail";
 
 // Pages
-import Home from "./pages/Home";
-import About from "./pages/About";
-import Projects from "./pages/Projects";
-import Skills from "./pages/Skills";
-import Contact from "./pages/Contact";
+import Home from "./Pages/Home";
+import About from "./Pages/About";
+import Projects from "./Pages/Projects";
+import Skills from "./Pages/Skills";
+import Contact from "./Pages/Contact";
 
 
 // Separate component for routes

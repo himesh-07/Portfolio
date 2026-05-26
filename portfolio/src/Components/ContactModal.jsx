@@ -1,6 +1,6 @@
 import { useState } from "react";
 import axios from "axios"; // <-- YEH LINE ADD KARNI HAI
-import AnimatedButton from "../components/AnimatedButton";
+import AnimatedButton from "../Components/AnimatedButton";
 import check from "../assets/check.png";
 
 export default function ContactModal({ close }) {
