@@ -115,7 +115,7 @@ const About = () => {
         
       </div> 
       
-              <a href="https://drive.google.com/file/d/1zwgBAGCeafZUbzh2BznS-NT8A27THqvj/view?usp=drive_link"
+              <a href="https://drive.google.com/file/d/1zwgBAGCeafZUbzh2BznS-NT8A27THqvj/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="">
