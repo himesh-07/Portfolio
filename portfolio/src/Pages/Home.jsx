@@ -238,7 +238,7 @@ export default function Home() {
       className=" w-full lg:w-1/2 font-mono space-y-6  text-white  text-center lg:text-left "
     >
       <p className="leading-relaxed text-sm sm:text-base md:text-lg lg:text-xl">
-        I'm a 4th-semester Computer Science student with a strong
+        I'm a 5th-semester Computer Science student with a strong
         passion for{" "}
         <span className="text-indigo-600 font-semibold">
           web development
